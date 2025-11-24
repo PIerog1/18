@@ -1,0 +1,4 @@
+1.tworzy tablice z numerami i sumuje tablice i wyswietla sume ostateczna.
+2.zamiast i<=numebrs.lenght to i < numbers.lenght
+3 w petli for żeby sprawdzić czy petla działa i w sumowaniu  czyli total+=numbers[1]
+4. "i" i "total"
